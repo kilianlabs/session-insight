@@ -31,6 +31,11 @@
   "dependencies": {
     "@hono/node-server": "^2.1.11",
     "@hono/zod-openapi": "^1.6.4",
+    "@opentelemetry/api": "^1.10.0",
+    "@opentelemetry/otlp-exporter-base": "^0.302.0",
+    "@opentelemetry/otlp-transformer": "^0.302.0",
+    "@opentelemetry/resources": "^3.1.2",
+    "@opentelemetry/sdk-logs": "^3.1.2",
     "hono": "^4.13.23",
     "ipaddr.js": "^2.5.0",
     "mmdb-lib": "^3.0.5",

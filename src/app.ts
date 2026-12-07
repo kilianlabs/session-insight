@@ -43,6 +43,7 @@ export function buildApp(options: { lookup: GeoLookup; isReady?: () => boolean }
     // Never log input, parser exceptions, or response payloads containing session data.
     c.get('logger').error(
       {
+        event: 'enrichment_failed',
         operation: 'enrich',
         error_type: 'urn:session-insight:error:internal',
         status: 500,

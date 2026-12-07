@@ -76,6 +76,25 @@ User-Agent, Client Hints, bodies, cookies, authorization headers, enrichment
 results, and raw parser errors. Raw paths and caller-supplied request IDs are
 logged; JSON encoding escapes embedded newlines.
 
+### OTLP log export
+
+Set `OTEL_EXPORTER_OTLP_LOGS_ENDPOINT=http://collector:4318/v1/logs` to send
+OTLP/HTTP protobuf logs alongside stdout. Use the full HTTP(S) logs URL
+(`/otlp/v1/logs` for Loki). Supply credentials over HTTPS through
+`OTEL_EXPORTER_OTLP_LOGS_HEADERS`, for example `Authorization=Bearer%20example-token`.
+Separate headers with commas and percent-encode values. Empty logs-specific
+headers fall back to `OTEL_EXPORTER_OTLP_HEADERS`.
+
+Export covers access, enrichment failures, listening, and shutdown. It includes
+known routes, standard HTTP methods, and request IDs of up to 128 ASCII letters,
+digits, underscores, or hyphens. Raw errors and listening addresses stay local.
+The service queues up to 1,024 records in memory, sends batches of up to 64,
+and allows three seconds for a final flush. An unavailable collector can lose
+logs while enrichment continues.
+
+To verify delivery, send `curl -H 'X-Request-ID: otlp-smoke-1' http://localhost:3000/health`.
+In Loki, query `{service_name="session-insight"} | request_id="otlp-smoke-1"`.
+
 ## Stop or remove the service
 
 Stop the container normally to let active requests finish. The service allows

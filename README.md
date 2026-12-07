@@ -98,6 +98,10 @@ take effect without a restart. Failed updates retry hourly while the last usable
 database remains active. See
 [deployment and database updates](docs/operations.md).
 
+Set `OTEL_EXPORTER_OTLP_LOGS_ENDPOINT` to send structured logs to a collector
+alongside JSON stdout. See [OTLP log export](docs/operations.md#otlp-log-export)
+for authentication and a delivery check.
+
 ## Help and feedback
 
 Report bugs or suggest improvements in [GitHub Issues](https://github.com/kilianlabs/session-insight/issues).
