@@ -30,7 +30,7 @@
   },
   "dependencies": {
     "@hono/node-server": "^2.1.11",
-    "@hono/zod-openapi": "^1.6.3",
+    "@hono/zod-openapi": "^1.6.4",
     "hono": "^4.13.23",
     "ipaddr.js": "^2.5.0",
     "mmdb-lib": "^3.0.5",
