@@ -29,31 +29,31 @@
     "check": "pnpm type-check && pnpm lint-check && pnpm format-check && pnpm test && pnpm openapi:check && pnpm build"
   },
   "dependencies": {
-    "@hono/node-server": "^2.1.11",
+    "@hono/node-server": "^2.1.13",
     "@hono/zod-openapi": "^1.6.4",
     "@opentelemetry/api": "^1.10.0",
-    "@opentelemetry/otlp-exporter-base": "^0.302.0",
-    "@opentelemetry/otlp-transformer": "^0.302.0",
-    "@opentelemetry/resources": "^3.1.2",
-    "@opentelemetry/sdk-logs": "^3.1.2",
+    "@opentelemetry/otlp-exporter-base": "^0.303.0",
+    "@opentelemetry/otlp-transformer": "^0.303.0",
+    "@opentelemetry/resources": "^3.2.0",
+    "@opentelemetry/sdk-logs": "^3.2.0",
     "hono": "^5.0.3",
     "ipaddr.js": "^2.5.0",
     "mmdb-lib": "^3.0.5",
     "pino": "^10.4.0",
-    "ua-parser-js": "^2.0.10",
+    "ua-parser-js": "^2.0.11",
     "zod": "^4.6.7"
   },
   "devDependencies": {
     "@apidevtools/swagger-parser": "^13.1.0",
-    "@types/node": "^26.6.11",
-    "oxfmt": "^0.81.0",
-    "oxlint": "^1.96.0",
-    "oxlint-tsgolint": "^7.0.2009",
-    "typescript": "^7.0.2",
+    "@types/node": "^26.6.12",
+    "oxfmt": "^0.83.0",
+    "oxlint": "^1.98.0",
+    "oxlint-tsgolint": "^7.1.2000",
+    "typescript": "^7.1.2",
     "vitest": "^5.1.2"
   },
   "engines": {
     "node": ">=26"
   },
-  "packageManager": "pnpm@12.26.0"
+  "packageManager": "pnpm@12.30.1"
 }
