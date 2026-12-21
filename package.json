@@ -36,7 +36,7 @@
     "@opentelemetry/otlp-transformer": "^0.302.0",
     "@opentelemetry/resources": "^3.1.2",
     "@opentelemetry/sdk-logs": "^3.1.2",
-    "hono": "^4.13.23",
+    "hono": "^5.0.3",
     "ipaddr.js": "^2.5.0",
     "mmdb-lib": "^3.0.5",
     "pino": "^10.4.0",
