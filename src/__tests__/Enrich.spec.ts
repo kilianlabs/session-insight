@@ -47,7 +47,7 @@ describe('session enrichment', () => {
     expect(result).toEqual({
       device_type: 'mobile',
       device_model: 'Pixel 9',
-      browser: 'Chrome',
+      browser: 'Mobile Chrome',
       os: 'Android',
       country_code: null,
       city: null,
